@@ -1,5 +1,7 @@
 # Easy Vault core
 
+[![test](https://github.com/reviralabs/easyvault-core/actions/workflows/test.yml/badge.svg)](https://github.com/reviralabs/easyvault-core/actions/workflows/test.yml)
+
 The encryption, file format and vault logic of [Easy Vault](https://easyvault.app), an
 encrypted photo vault for iPhone and iPad. This is the code that encrypts your photos in the
 app, published so anyone can check how it works, and so your files never depend on the app
@@ -15,7 +17,9 @@ existing.
 - **No lock-in.** Your photos are never trapped in the app. Even without Easy Vault, your
   recovery key opens them.
 
-The full on-disk format is in [FORMAT.md](FORMAT.md).
+The full on-disk format is in [FORMAT.md](FORMAT.md), and the release history in
+[CHANGELOG.md](CHANGELOG.md). The architecture paper, with the threat model, is at
+[easyvault.app/security/architecture](https://easyvault.app/security/architecture).
 
 ## Open a vault without the app
 

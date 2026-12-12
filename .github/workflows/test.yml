@@ -1,5 +1,10 @@
 name: test
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * 1'  # every Monday, so the badge reflects current toolchains
 jobs:
   macos:
     runs-on: macos-15
